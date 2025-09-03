@@ -17,11 +17,11 @@ const ContactPage = () => {
     });
   };
 
-  const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
-    e.preventDefault();
-    // Handle form submission here
-    console.log('Form submitted:', formData);
-  };
+  // const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
+  //   e.preventDefault();
+  //   // Handle form submission here
+  //   console.log('Form submitted:', formData);
+  // };
 
   return (
     <div className="bg-white">
@@ -55,7 +55,7 @@ const ContactPage = () => {
                 Contact Information
               </h2>
               <p className="text-gray-600 text-base sm:text-lg leading-relaxed">
-                We're here to help you secure what matters most. Reach out to us through any of the following channels.
+                We&apos;re here to help you secure what matters most. Reach out to us through any of the following channels.
               </p>
             </div>
 
@@ -124,7 +124,7 @@ const ContactPage = () => {
           <div className="bg-white shadow-2xl rounded-2xl p-8 border border-gray-100">
             <div className="mb-8">
               <h3 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">Send us a Message</h3>
-              <p className="text-gray-600">Fill out the form below and we'll get back to you within 24 hours.</p>
+              <p className="text-gray-600">Fill out the form below and we&apos;ll get back to you within 24 hours.</p>
             </div>
 
             <div className="space-y-6">

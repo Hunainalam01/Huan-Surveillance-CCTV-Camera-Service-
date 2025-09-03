@@ -297,7 +297,7 @@ function About() {
                                     <div className="max-h-0 overflow-hidden transition-all duration-300 group-hover:max-h-40 group-hover:mt-4">
                                         <p className="text-gray-600 leading-relaxed">
                                             Every security need is unique. We provide fully customizable CCTV solutions tailored to your
-                                            specific requirements, whether it's for residential, commercial, or industrial applications.
+                                            specific requirements, whether it&apos;s for residential, commercial, or industrial applications.
                                             From basic monitoring to advanced analytics.
                                         </p>
                                     </div>

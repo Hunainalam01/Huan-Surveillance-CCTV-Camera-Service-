@@ -18,7 +18,7 @@ function HeroSection() {
                     </h1>
                     <p className="mt-6 sm:text-xl text-md text-center overflow-x-hidden max-w-full">
                         Cutting-edge CCTV solutions for ultimate peace of mind.
-                        Britannia Fire & Security is one of the UK's leading companies for the design, 
+                        Britannia Fire & Security is one of the UK&apos;s leading companies for the design, 
                         installation and maintenance of fire and security systems.
                     </p>
                 </div>
