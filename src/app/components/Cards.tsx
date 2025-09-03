@@ -30,44 +30,44 @@ const SecurityCards = () => {
   ];
 
   return (
-    <div className="min-h-auto py-14 bg-gradient-to-br from-blue-900 via-blue-800 to-blue-700 p-4 flex items-center justify-center">
-      {/* Main container - responsive grid */}
+<div className="min-h-auto py-14 bg-black p-4 flex items-center justify-center">      {/* Main container - responsive grid */}
       <div className="w-full max-w-7xl">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
-          
+
           {cards.map((card, index) => (
-            <div 
+            <div
               key={card.id}
               className={`
-                bg-white/95 backdrop-blur-sm rounded-2xl p-8 
+                bg-white backdrop-blur-sm rounded-2xl p-8 
                 transform transition-all duration-300 ease-out
-                hover:scale-105 hover:shadow-2xl hover:bg-white
-                shadow-lg border border-white/20
+                hover:scale-105 hover:shadow-2xl 
+                shadow-lg border border-[#4caf50]
                 min-h-[280px] sm:min-h-[320px]
-                flex flex-col
+                flex flex-col 
                 ${index < cards.length - 1 ? 'relative' : ''}
-              `}
+              group   `}
             >
               {/* Card Header - Icon and Number */}
               <div className="flex items-center justify-between mb-6">
                 {/* Icon */}
-                <div className="w-12 h-12 bg-gradient-to-br from-green-400 to-green-600 rounded-xl flex items-center justify-center shadow-lg">
-                  {card.icon}
+                <div className="w-12 h-12 from-green-400 to-green-600 rounded-xl flex items-center justify-center shadow-lg shadow-green-500/20 ">
+                  {React.cloneElement(card.icon, { className: "w-10 h-10 text-[#4caf50] transition-colors duration-300 group-hover:text-[#4caf50]" })}
+                  {/* ✅ added hover effect only for icon */}
                 </div>
-                
+
                 {/* Number */}
-                <span className="text-4xl sm:text-5xl font-black text-gray-900 opacity-90">
+                <span className="text-4xl sm:text-5xl font-black text-black opacity-90 transition-colors duration-300 group-hover:text-[#4caf50]">
                   {card.number}
                 </span>
               </div>
 
               {/* Card Content */}
-              <div className="flex-1 flex flex-col">
+              <div className="flex-1 flex flex-col ">
                 {/* Title */}
-                <h3 className="text-xl sm:text-2xl font-bold text-gray-900 mb-4 leading-tight">
+                <h3 className="text-xl sm:text-2xl font-bold  text-black mb-4 leading-tight transition-colors duration-300 group-hover:text-[#4caf50]">
                   {card.title}
                 </h3>
-                
+
                 {/* Description */}
                 <p className="text-gray-600 text-sm sm:text-base leading-relaxed flex-1">
                   {card.description}
@@ -80,7 +80,7 @@ const SecurityCards = () => {
               )}
             </div>
           ))}
-          
+
         </div>
       </div>
     </div>

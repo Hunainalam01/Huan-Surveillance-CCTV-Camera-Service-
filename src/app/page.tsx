@@ -1,9 +1,10 @@
 "use client";
 import React from "react";
 import HeroSection from "./components/HeroSection";
-// import Cards from "./components/Cards";
 import SecurityCards from "./components/Cards";
-
+import AboutUs from "./components/AboutUs";
+import OurServices from "./components/OurService";
+import WhyChooseUs from "./components/ChooseUs";
 
 
 
@@ -12,6 +13,9 @@ export default function Home() {
     <div>
       <HeroSection />
       <SecurityCards />
+      <AboutUs />
+      <OurServices />
+      <WhyChooseUs />
     </div>
   );
 }
